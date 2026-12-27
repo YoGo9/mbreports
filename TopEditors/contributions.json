@@ -1,28 +1,28 @@
 {
-  "snapshot_date": "2026-12-16",
+  "snapshot_date": "2026-12-26",
   "editors": {
     "1319546": {
-      "release_groups_added": 66194,
-      "releases_added": 85306,
-      "artists_added": 75529,
-      "works_added": 253822
+      "release_groups_added": 67432,
+      "releases_added": 86540,
+      "artists_added": 75782,
+      "works_added": 253997
     },
     "606889": {
-      "release_groups_added": 51355,
-      "releases_added": 78378,
-      "artists_added": 35182,
-      "works_added": 91587
+      "release_groups_added": 51388,
+      "releases_added": 78440,
+      "artists_added": 35185,
+      "works_added": 91633
     },
     "326637": {
       "release_groups_added": 7927,
       "releases_added": 12591,
       "artists_added": 37763,
-      "works_added": 177439
+      "works_added": 177440
     },
     "508573": {
-      "release_groups_added": 17774,
-      "releases_added": 26474,
-      "artists_added": 19651,
+      "release_groups_added": 17775,
+      "releases_added": 26478,
+      "artists_added": 19653,
       "works_added": 40382
     },
     "224057": {
@@ -32,34 +32,34 @@
       "works_added": 21083
     },
     "2012171": {
-      "release_groups_added": 24090,
-      "releases_added": 24288,
-      "artists_added": 12363,
-      "works_added": 60158
+      "release_groups_added": 24109,
+      "releases_added": 24307,
+      "artists_added": 12372,
+      "works_added": 60265
     },
     "414320": {
       "release_groups_added": 2774,
       "releases_added": 4102,
       "artists_added": 10125,
-      "works_added": 41876
+      "works_added": 41906
     },
     "632964": {
       "release_groups_added": 3545,
-      "releases_added": 6858,
-      "artists_added": 8211,
-      "works_added": 27640
+      "releases_added": 6860,
+      "artists_added": 8216,
+      "works_added": 27671
     },
     "561161": {
-      "release_groups_added": 32252,
-      "releases_added": 34384,
-      "artists_added": 13012,
+      "release_groups_added": 32267,
+      "releases_added": 34400,
+      "artists_added": 13013,
       "works_added": 1843
     },
     "1317704": {
-      "release_groups_added": 4344,
-      "releases_added": 19586,
-      "artists_added": 11303,
-      "works_added": 16219
+      "release_groups_added": 4347,
+      "releases_added": 19599,
+      "artists_added": 11334,
+      "works_added": 16237
     },
     "199482": {
       "release_groups_added": 1830,
@@ -68,16 +68,16 @@
       "works_added": 5468
     },
     "2409660": {
-      "release_groups_added": 17398,
-      "releases_added": 20270,
-      "artists_added": 6386,
-      "works_added": 22144
+      "release_groups_added": 17464,
+      "releases_added": 20338,
+      "artists_added": 6396,
+      "works_added": 22153
     },
     "2033600": {
-      "release_groups_added": 1693,
-      "releases_added": 4075,
-      "artists_added": 9233,
-      "works_added": 22251
+      "release_groups_added": 1703,
+      "releases_added": 4093,
+      "artists_added": 9242,
+      "works_added": 22277
     },
     "52304": {
       "release_groups_added": 13896,
@@ -87,32 +87,32 @@
     },
     "1126444": {
       "release_groups_added": 2234,
-      "releases_added": 7586,
+      "releases_added": 7587,
       "artists_added": 992,
       "works_added": 1611
     },
     "407536": {
       "release_groups_added": 552,
       "releases_added": 768,
-      "artists_added": 6368,
-      "works_added": 8163
+      "artists_added": 6371,
+      "works_added": 8170
     },
     "414287": {
-      "release_groups_added": 21159,
-      "releases_added": 38405,
-      "artists_added": 10115,
-      "works_added": 18322
+      "release_groups_added": 21174,
+      "releases_added": 38431,
+      "artists_added": 10129,
+      "works_added": 18365
     },
     "38521": {
       "release_groups_added": 2004,
       "releases_added": 4304,
-      "artists_added": 24104,
-      "works_added": 4688
+      "artists_added": 24109,
+      "works_added": 4696
     },
     "321185": {
-      "release_groups_added": 78128,
-      "releases_added": 82858,
-      "artists_added": 35163,
+      "release_groups_added": 78167,
+      "releases_added": 82901,
+      "artists_added": 35171,
       "works_added": 325
     },
     "62590": {
@@ -134,21 +134,21 @@
       "works_added": 4412
     },
     "2072769": {
-      "release_groups_added": 18195,
-      "releases_added": 31601,
-      "artists_added": 7866,
+      "release_groups_added": 18299,
+      "releases_added": 31722,
+      "artists_added": 7880,
       "works_added": 3470
     },
     "458970": {
-      "release_groups_added": 6455,
-      "releases_added": 10197,
-      "artists_added": 10238,
+      "release_groups_added": 6467,
+      "releases_added": 10211,
+      "artists_added": 10253,
       "works_added": 14557
     },
     "1559371": {
-      "release_groups_added": 9096,
-      "releases_added": 15863,
-      "artists_added": 4254,
+      "release_groups_added": 9218,
+      "releases_added": 15995,
+      "artists_added": 4292,
       "works_added": 1814
     },
     "859896": {
@@ -166,14 +166,14 @@
     "483691": {
       "release_groups_added": 15367,
       "releases_added": 15825,
-      "artists_added": 11510,
-      "works_added": 21179
+      "artists_added": 11511,
+      "works_added": 21180
     },
     "1896301": {
-      "release_groups_added": 2398,
-      "releases_added": 2451,
-      "artists_added": 5404,
-      "works_added": 14439
+      "release_groups_added": 2401,
+      "releases_added": 2454,
+      "artists_added": 5409,
+      "works_added": 14449
     },
     "360197": {
       "release_groups_added": 604,
@@ -182,33 +182,33 @@
       "works_added": 2143
     },
     "2274995": {
-      "release_groups_added": 34777,
-      "releases_added": 40069,
-      "artists_added": 9120,
-      "works_added": 37063
+      "release_groups_added": 34910,
+      "releases_added": 40226,
+      "artists_added": 9158,
+      "works_added": 37430
     },
     "251759": {
-      "release_groups_added": 4244,
-      "releases_added": 7729,
-      "artists_added": 3132,
+      "release_groups_added": 4247,
+      "releases_added": 7736,
+      "artists_added": 3135,
       "works_added": 27522
     },
     "1785874": {
       "release_groups_added": 127,
       "releases_added": 387,
-      "artists_added": 1973,
+      "artists_added": 1974,
       "works_added": 4548
     },
     "2081662": {
-      "release_groups_added": 6228,
-      "releases_added": 13302,
-      "artists_added": 2495,
-      "works_added": 43555
+      "release_groups_added": 6233,
+      "releases_added": 13316,
+      "artists_added": 2500,
+      "works_added": 43565
     },
     "127391": {
       "release_groups_added": 1032,
       "releases_added": 2807,
-      "artists_added": 6849,
+      "artists_added": 6867,
       "works_added": 162
     },
     "750687": {
@@ -242,34 +242,34 @@
       "works_added": 24270
     },
     "123970": {
-      "release_groups_added": 2855,
-      "releases_added": 8018,
-      "artists_added": 881,
-      "works_added": 1961
+      "release_groups_added": 2874,
+      "releases_added": 8132,
+      "artists_added": 890,
+      "works_added": 1972
     },
     "2110175": {
       "release_groups_added": 945,
       "releases_added": 2600,
-      "artists_added": 1315,
+      "artists_added": 1316,
       "works_added": 66
     },
-    "1244720": {
-      "release_groups_added": 3907,
-      "releases_added": 4480,
-      "artists_added": 6342,
-      "works_added": 29114
-    },
     "554353": {
-      "release_groups_added": 10662,
-      "releases_added": 22895,
-      "artists_added": 8990,
-      "works_added": 10375
+      "release_groups_added": 10705,
+      "releases_added": 23023,
+      "artists_added": 9016,
+      "works_added": 10406
+    },
+    "1244720": {
+      "release_groups_added": 3911,
+      "releases_added": 4485,
+      "artists_added": 6381,
+      "works_added": 29114
     },
     "285909": {
       "release_groups_added": 793,
-      "releases_added": 3972,
+      "releases_added": 3974,
       "artists_added": 5381,
-      "works_added": 6019
+      "works_added": 6025
     },
     "1532636": {
       "release_groups_added": 64871,
@@ -284,10 +284,10 @@
       "works_added": 17388
     },
     "691876": {
-      "release_groups_added": 10025,
-      "releases_added": 15982,
-      "artists_added": 10193,
-      "works_added": 6186
+      "release_groups_added": 10040,
+      "releases_added": 16012,
+      "artists_added": 10213,
+      "works_added": 6200
     },
     "446280": {
       "release_groups_added": 399,
@@ -295,17 +295,17 @@
       "artists_added": 233,
       "works_added": 1207
     },
+    "1764008": {
+      "release_groups_added": 6553,
+      "releases_added": 8995,
+      "artists_added": 3943,
+      "works_added": 21191
+    },
     "192108": {
       "release_groups_added": 4513,
       "releases_added": 13020,
       "artists_added": 20144,
       "works_added": 7072
-    },
-    "1764008": {
-      "release_groups_added": 6553,
-      "releases_added": 8979,
-      "artists_added": 3941,
-      "works_added": 21028
     },
     "481628": {
       "release_groups_added": 6,
@@ -326,8 +326,8 @@
       "works_added": 2948
     },
     "1962867": {
-      "release_groups_added": 1067,
-      "releases_added": 2453,
+      "release_groups_added": 1069,
+      "releases_added": 2459,
       "artists_added": 1692,
       "works_added": 8097
     },
@@ -344,9 +344,9 @@
       "works_added": 0
     },
     "463559": {
-      "release_groups_added": 11450,
-      "releases_added": 16836,
-      "artists_added": 8294,
+      "release_groups_added": 11463,
+      "releases_added": 16851,
+      "artists_added": 8316,
       "works_added": 1550
     },
     "1448572": {
@@ -355,23 +355,35 @@
       "artists_added": 12099,
       "works_added": 9941
     },
+    "339923": {
+      "release_groups_added": 778,
+      "releases_added": 1821,
+      "artists_added": 11915,
+      "works_added": 446
+    },
     "1723579": {
       "release_groups_added": 18003,
       "releases_added": 22714,
       "artists_added": 7641,
       "works_added": 25
     },
-    "339923": {
-      "release_groups_added": 778,
-      "releases_added": 1821,
-      "artists_added": 11914,
-      "works_added": 446
+    "1307588": {
+      "release_groups_added": 9053,
+      "releases_added": 11758,
+      "artists_added": 12756,
+      "works_added": 9908
     },
     "2463836": {
       "release_groups_added": 5149,
       "releases_added": 7678,
       "artists_added": 1895,
       "works_added": 2559
+    },
+    "2134167": {
+      "release_groups_added": 3166,
+      "releases_added": 6470,
+      "artists_added": 6772,
+      "works_added": 13211
     },
     "53705": {
       "release_groups_added": 1064,
@@ -381,39 +393,27 @@
     },
     "1032528": {
       "release_groups_added": 4751,
-      "releases_added": 7023,
+      "releases_added": 7024,
       "artists_added": 5049,
       "works_added": 2767
-    },
-    "1307588": {
-      "release_groups_added": 9051,
-      "releases_added": 11750,
-      "artists_added": 12747,
-      "works_added": 9879
     },
     "1148900": {
       "release_groups_added": 2726,
       "releases_added": 5694,
       "artists_added": 5782,
-      "works_added": 14336
+      "works_added": 14337
     },
     "1435831": {
       "release_groups_added": 3924,
-      "releases_added": 12564,
+      "releases_added": 12567,
       "artists_added": 918,
       "works_added": 0
-    },
-    "2134167": {
-      "release_groups_added": 3040,
-      "releases_added": 6329,
-      "artists_added": 6743,
-      "works_added": 13182
     },
     "1968837": {
       "release_groups_added": 185,
       "releases_added": 728,
-      "artists_added": 6470,
-      "works_added": 10566
+      "artists_added": 6487,
+      "works_added": 10567
     },
     "29366": {
       "release_groups_added": 2360,
@@ -422,16 +422,16 @@
       "works_added": 12521
     },
     "1975551": {
-      "release_groups_added": 1165,
-      "releases_added": 1962,
-      "artists_added": 2612,
+      "release_groups_added": 1167,
+      "releases_added": 1964,
+      "artists_added": 2619,
       "works_added": 1996
     },
     "291699": {
-      "release_groups_added": 1146,
-      "releases_added": 2886,
-      "artists_added": 7621,
-      "works_added": 4514
+      "release_groups_added": 1153,
+      "releases_added": 2898,
+      "artists_added": 7622,
+      "works_added": 4539
     },
     "2107733": {
       "release_groups_added": 5644,
@@ -440,15 +440,15 @@
       "works_added": 1797
     },
     "594475": {
-      "release_groups_added": 22209,
-      "releases_added": 27054,
-      "artists_added": 11480,
+      "release_groups_added": 22218,
+      "releases_added": 27063,
+      "artists_added": 11482,
       "works_added": 579
     },
     "443915": {
-      "release_groups_added": 2779,
-      "releases_added": 4578,
-      "artists_added": 3655,
+      "release_groups_added": 2923,
+      "releases_added": 4786,
+      "artists_added": 3713,
       "works_added": 11435
     },
     "388788": {
@@ -458,10 +458,10 @@
       "works_added": 402
     },
     "2669579": {
-      "release_groups_added": 2867,
-      "releases_added": 4005,
-      "artists_added": 6827,
-      "works_added": 3077
+      "release_groups_added": 2886,
+      "releases_added": 4035,
+      "artists_added": 6876,
+      "works_added": 3115
     },
     "586689": {
       "release_groups_added": 5644,
@@ -481,6 +481,12 @@
       "artists_added": 1692,
       "works_added": 70404
     },
+    "2470204": {
+      "release_groups_added": 8639,
+      "releases_added": 9121,
+      "artists_added": 1402,
+      "works_added": 0
+    },
     "606695": {
       "release_groups_added": 0,
       "releases_added": 0,
@@ -494,10 +500,10 @@
       "works_added": 179
     },
     "2268906": {
-      "release_groups_added": 3906,
-      "releases_added": 5225,
+      "release_groups_added": 3908,
+      "releases_added": 5231,
       "artists_added": 1697,
-      "works_added": 7986
+      "works_added": 7992
     },
     "2039206": {
       "release_groups_added": 3508,
@@ -505,29 +511,23 @@
       "artists_added": 2203,
       "works_added": 20432
     },
+    "2568506": {
+      "release_groups_added": 19353,
+      "releases_added": 21279,
+      "artists_added": 7764,
+      "works_added": 10161
+    },
     "36714": {
       "release_groups_added": 2520,
       "releases_added": 11795,
       "artists_added": 5034,
       "works_added": 5
     },
-    "2568506": {
-      "release_groups_added": 19250,
-      "releases_added": 21168,
-      "artists_added": 7629,
-      "works_added": 10161
-    },
     "296262": {
-      "release_groups_added": 6006,
-      "releases_added": 14705,
-      "artists_added": 7018,
+      "release_groups_added": 6012,
+      "releases_added": 14712,
+      "artists_added": 7020,
       "works_added": 632
-    },
-    "2470204": {
-      "release_groups_added": 7877,
-      "releases_added": 8340,
-      "artists_added": 1285,
-      "works_added": 0
     },
     "2158501": {
       "release_groups_added": 427,
@@ -541,23 +541,29 @@
       "artists_added": 20417,
       "works_added": 1828
     },
+    "2169167": {
+      "release_groups_added": 3841,
+      "releases_added": 11758,
+      "artists_added": 1875,
+      "works_added": 1543
+    },
     "1183270": {
       "release_groups_added": 0,
       "releases_added": 0,
       "artists_added": 0,
       "works_added": 0
     },
-    "2169167": {
-      "release_groups_added": 3840,
-      "releases_added": 11691,
-      "artists_added": 1873,
-      "works_added": 1543
-    },
     "1907346": {
-      "release_groups_added": 13127,
-      "releases_added": 15056,
-      "artists_added": 4413,
+      "release_groups_added": 13141,
+      "releases_added": 15070,
+      "artists_added": 4414,
       "works_added": 615
+    },
+    "1717618": {
+      "release_groups_added": 10093,
+      "releases_added": 10583,
+      "artists_added": 6403,
+      "works_added": 1526
     },
     "165158": {
       "release_groups_added": 2775,
@@ -570,12 +576,6 @@
       "releases_added": 7650,
       "artists_added": 6122,
       "works_added": 8533
-    },
-    "1717618": {
-      "release_groups_added": 10006,
-      "releases_added": 10488,
-      "artists_added": 6297,
-      "works_added": 1526
     },
     "141250": {
       "release_groups_added": 2553,
@@ -596,33 +596,33 @@
       "works_added": 6291
     },
     "85608": {
-      "release_groups_added": 5712,
-      "releases_added": 8054,
-      "artists_added": 2935,
+      "release_groups_added": 5719,
+      "releases_added": 8073,
+      "artists_added": 2941,
       "works_added": 832
     },
-    "2363013": {
-      "release_groups_added": 12778,
-      "releases_added": 15344,
-      "artists_added": 6219,
-      "works_added": 901
-    },
     "1590527": {
-      "release_groups_added": 5383,
-      "releases_added": 6253,
-      "artists_added": 2706,
+      "release_groups_added": 5465,
+      "releases_added": 6339,
+      "artists_added": 2732,
       "works_added": 9538
     },
+    "2363013": {
+      "release_groups_added": 12779,
+      "releases_added": 15345,
+      "artists_added": 6221,
+      "works_added": 901
+    },
     "1765600": {
-      "release_groups_added": 512,
-      "releases_added": 1527,
-      "artists_added": 687,
-      "works_added": 2581
+      "release_groups_added": 515,
+      "releases_added": 1529,
+      "artists_added": 689,
+      "works_added": 2587
     },
     "782147": {
-      "release_groups_added": 33007,
-      "releases_added": 34043,
-      "artists_added": 24658,
+      "release_groups_added": 33009,
+      "releases_added": 34046,
+      "artists_added": 24660,
       "works_added": 0
     },
     "2162162": {
@@ -632,10 +632,16 @@
       "works_added": 0
     },
     "2185208": {
-      "release_groups_added": 2208,
-      "releases_added": 3963,
-      "artists_added": 831,
-      "works_added": 3909
+      "release_groups_added": 2214,
+      "releases_added": 3978,
+      "artists_added": 836,
+      "works_added": 3919
+    },
+    "99023": {
+      "release_groups_added": 512,
+      "releases_added": 1738,
+      "artists_added": 198,
+      "works_added": 5622
     },
     "705683": {
       "release_groups_added": 3714,
@@ -643,35 +649,41 @@
       "artists_added": 5463,
       "works_added": 1134
     },
+    "1304728": {
+      "release_groups_added": 3131,
+      "releases_added": 4749,
+      "artists_added": 4287,
+      "works_added": 9805
+    },
     "704456": {
       "release_groups_added": 345,
       "releases_added": 691,
       "artists_added": 714,
       "works_added": 54
     },
-    "1304728": {
-      "release_groups_added": 3114,
-      "releases_added": 4715,
-      "artists_added": 4277,
-      "works_added": 9782
-    },
-    "99023": {
-      "release_groups_added": 511,
-      "releases_added": 1732,
-      "artists_added": 198,
-      "works_added": 5536
-    },
     "261743": {
-      "release_groups_added": 10527,
-      "releases_added": 13945,
+      "release_groups_added": 10536,
+      "releases_added": 13957,
       "artists_added": 1717,
       "works_added": 0
+    },
+    "125686": {
+      "release_groups_added": 3314,
+      "releases_added": 7359,
+      "artists_added": 2352,
+      "works_added": 531
     },
     "185722": {
       "release_groups_added": 20,
       "releases_added": 58,
       "artists_added": 451,
       "works_added": 361
+    },
+    "275512": {
+      "release_groups_added": 1164,
+      "releases_added": 2346,
+      "artists_added": 2090,
+      "works_added": 6888
     },
     "1313697": {
       "release_groups_added": 12210,
@@ -680,22 +692,16 @@
       "works_added": 5369
     },
     "300757": {
-      "release_groups_added": 13141,
-      "releases_added": 15666,
+      "release_groups_added": 13142,
+      "releases_added": 15667,
       "artists_added": 3861,
       "works_added": 21735
     },
-    "275512": {
-      "release_groups_added": 1159,
-      "releases_added": 2334,
-      "artists_added": 2088,
-      "works_added": 6840
-    },
-    "125686": {
-      "release_groups_added": 3185,
-      "releases_added": 7207,
-      "artists_added": 2341,
-      "works_added": 531
+    "1265101": {
+      "release_groups_added": 1035,
+      "releases_added": 3085,
+      "artists_added": 392,
+      "works_added": 132
     },
     "1362851": {
       "release_groups_added": 574,
@@ -709,17 +715,11 @@
       "artists_added": 1043,
       "works_added": 18797
     },
-    "1265101": {
-      "release_groups_added": 1023,
-      "releases_added": 3061,
-      "artists_added": 379,
-      "works_added": 131
-    },
     "2055061": {
-      "release_groups_added": 7517,
-      "releases_added": 9605,
+      "release_groups_added": 7521,
+      "releases_added": 9609,
       "artists_added": 2805,
-      "works_added": 16021
+      "works_added": 16034
     },
     "119175": {
       "release_groups_added": 2545,
@@ -727,41 +727,41 @@
       "artists_added": 7027,
       "works_added": 345
     },
+    "2093892": {
+      "release_groups_added": 1078,
+      "releases_added": 1701,
+      "artists_added": 803,
+      "works_added": 3522
+    },
     "68620": {
       "release_groups_added": 63,
       "releases_added": 1452,
       "artists_added": 2215,
       "works_added": 941
     },
-    "2093892": {
-      "release_groups_added": 1076,
-      "releases_added": 1695,
-      "artists_added": 793,
-      "works_added": 3443
+    "275757": {
+      "release_groups_added": 5256,
+      "releases_added": 5726,
+      "artists_added": 3514,
+      "works_added": 5044
     },
     "2900089": {
-      "release_groups_added": 3657,
-      "releases_added": 3736,
+      "release_groups_added": 3663,
+      "releases_added": 3742,
       "artists_added": 865,
       "works_added": 0
     },
-    "275757": {
-      "release_groups_added": 5225,
-      "releases_added": 5695,
-      "artists_added": 3464,
-      "works_added": 4977
-    },
     "26886": {
-      "release_groups_added": 6750,
-      "releases_added": 9527,
+      "release_groups_added": 6770,
+      "releases_added": 9555,
       "artists_added": 5389,
       "works_added": 1
     },
     "2029971": {
-      "release_groups_added": 5275,
-      "releases_added": 7530,
+      "release_groups_added": 5284,
+      "releases_added": 7555,
       "artists_added": 2693,
-      "works_added": 7404
+      "works_added": 7427
     },
     "484929": {
       "release_groups_added": 1468,
@@ -769,9 +769,15 @@
       "artists_added": 816,
       "works_added": 707
     },
+    "1601832": {
+      "release_groups_added": 1192,
+      "releases_added": 2067,
+      "artists_added": 3389,
+      "works_added": 5487
+    },
     "2307798": {
-      "release_groups_added": 2318,
-      "releases_added": 9542,
+      "release_groups_added": 2320,
+      "releases_added": 9547,
       "artists_added": 1107,
       "works_added": 587
     },
@@ -782,9 +788,9 @@
       "works_added": 5397
     },
     "1966792": {
-      "release_groups_added": 6659,
-      "releases_added": 6888,
-      "artists_added": 4042,
+      "release_groups_added": 6676,
+      "releases_added": 6905,
+      "artists_added": 4045,
       "works_added": 1670
     },
     "115994": {
@@ -800,16 +806,10 @@
       "works_added": 4720
     },
     "1986073": {
-      "release_groups_added": 11855,
-      "releases_added": 16341,
+      "release_groups_added": 11866,
+      "releases_added": 16354,
       "artists_added": 3361,
       "works_added": 9472
-    },
-    "1601832": {
-      "release_groups_added": 1159,
-      "releases_added": 1979,
-      "artists_added": 3352,
-      "works_added": 5453
     },
     "635606": {
       "release_groups_added": 345,
@@ -820,18 +820,18 @@
     "464192": {
       "release_groups_added": 4354,
       "releases_added": 5396,
-      "artists_added": 2744,
+      "artists_added": 2747,
       "works_added": 13363
     },
     "1975307": {
-      "release_groups_added": 1511,
-      "releases_added": 3644,
-      "artists_added": 2896,
+      "release_groups_added": 1525,
+      "releases_added": 3662,
+      "artists_added": 2901,
       "works_added": 560
     },
     "153545": {
-      "release_groups_added": 1599,
-      "releases_added": 3359,
+      "release_groups_added": 1603,
+      "releases_added": 3363,
       "artists_added": 3526,
       "works_added": 435
     },
@@ -860,13 +860,13 @@
       "works_added": 2957
     },
     "1077594": {
-      "release_groups_added": 24002,
-      "releases_added": 28840,
-      "artists_added": 4821,
+      "release_groups_added": 24014,
+      "releases_added": 28857,
+      "artists_added": 4822,
       "works_added": 0
     },
     "385942": {
-      "release_groups_added": 556,
+      "release_groups_added": 557,
       "releases_added": 2372,
       "artists_added": 3505,
       "works_added": 2986
@@ -878,9 +878,9 @@
       "works_added": 1987
     },
     "697713": {
-      "release_groups_added": 4296,
-      "releases_added": 5988,
-      "artists_added": 3271,
+      "release_groups_added": 4299,
+      "releases_added": 5991,
+      "artists_added": 3272,
       "works_added": 4113
     },
     "476335": {
@@ -890,10 +890,16 @@
       "works_added": 5947
     },
     "2116823": {
-      "release_groups_added": 9760,
-      "releases_added": 11916,
-      "artists_added": 2746,
+      "release_groups_added": 9765,
+      "releases_added": 11929,
+      "artists_added": 2748,
       "works_added": 4423
+    },
+    "2652974": {
+      "release_groups_added": 1254,
+      "releases_added": 1449,
+      "artists_added": 894,
+      "works_added": 1
     },
     "37736": {
       "release_groups_added": 139,
@@ -902,16 +908,22 @@
       "works_added": 34
     },
     "1585205": {
-      "release_groups_added": 9728,
-      "releases_added": 14207,
-      "artists_added": 2957,
-      "works_added": 481
+      "release_groups_added": 9747,
+      "releases_added": 14246,
+      "artists_added": 2959,
+      "works_added": 517
     },
-    "2652974": {
-      "release_groups_added": 1241,
-      "releases_added": 1434,
-      "artists_added": 887,
-      "works_added": 1
+    "566868": {
+      "release_groups_added": 1056,
+      "releases_added": 1385,
+      "artists_added": 653,
+      "works_added": 6396
+    },
+    "2270828": {
+      "release_groups_added": 9684,
+      "releases_added": 9998,
+      "artists_added": 3347,
+      "works_added": 961
     },
     "262912": {
       "release_groups_added": 1084,
@@ -919,23 +931,11 @@
       "artists_added": 4981,
       "works_added": 8821
     },
-    "2270828": {
-      "release_groups_added": 9637,
-      "releases_added": 9948,
-      "artists_added": 3331,
-      "works_added": 961
-    },
     "1651285": {
       "release_groups_added": 1231,
       "releases_added": 1507,
       "artists_added": 2984,
       "works_added": 2650
-    },
-    "566868": {
-      "release_groups_added": 1043,
-      "releases_added": 1371,
-      "artists_added": 639,
-      "works_added": 6371
     },
     "1178207": {
       "release_groups_added": 2943,
@@ -944,32 +944,38 @@
       "works_added": 1691
     },
     "1296719": {
-      "release_groups_added": 9995,
-      "releases_added": 10568,
-      "artists_added": 761,
+      "release_groups_added": 10022,
+      "releases_added": 10597,
+      "artists_added": 762,
       "works_added": 1651
     },
     "286883": {
-      "release_groups_added": 311,
-      "releases_added": 487,
+      "release_groups_added": 312,
+      "releases_added": 488,
       "artists_added": 171,
       "works_added": 395
     },
     "516442": {
-      "release_groups_added": 2501,
-      "releases_added": 3859,
-      "artists_added": 4760,
+      "release_groups_added": 2508,
+      "releases_added": 3870,
+      "artists_added": 4763,
       "works_added": 5284
     },
     "2069151": {
-      "release_groups_added": 2854,
-      "releases_added": 4482,
+      "release_groups_added": 2858,
+      "releases_added": 4487,
       "artists_added": 778,
-      "works_added": 4492
+      "works_added": 4496
+    },
+    "2404756": {
+      "release_groups_added": 5830,
+      "releases_added": 6047,
+      "artists_added": 2734,
+      "works_added": 200
     },
     "625925": {
       "release_groups_added": 827,
-      "releases_added": 1647,
+      "releases_added": 1648,
       "artists_added": 2864,
       "works_added": 2796
     },
@@ -991,12 +997,6 @@
       "artists_added": 409,
       "works_added": 32
     },
-    "2404756": {
-      "release_groups_added": 5663,
-      "releases_added": 5877,
-      "artists_added": 2645,
-      "works_added": 200
-    },
     "607333": {
       "release_groups_added": 0,
       "releases_added": 0,
@@ -1009,17 +1009,29 @@
       "artists_added": 1021,
       "works_added": 1994
     },
+    "2449849": {
+      "release_groups_added": 1605,
+      "releases_added": 5977,
+      "artists_added": 662,
+      "works_added": 2440
+    },
     "103426": {
-      "release_groups_added": 1826,
-      "releases_added": 4129,
-      "artists_added": 2075,
+      "release_groups_added": 1897,
+      "releases_added": 4202,
+      "artists_added": 2083,
       "works_added": 4445
     },
     "2301688": {
-      "release_groups_added": 2224,
-      "releases_added": 4539,
+      "release_groups_added": 2234,
+      "releases_added": 4586,
       "artists_added": 1925,
-      "works_added": 1509
+      "works_added": 1510
+    },
+    "2384952": {
+      "release_groups_added": 1192,
+      "releases_added": 3025,
+      "artists_added": 774,
+      "works_added": 2099
     },
     "166392": {
       "release_groups_added": 645,
@@ -1028,20 +1040,14 @@
       "works_added": 1105
     },
     "334556": {
-      "release_groups_added": 585,
-      "releases_added": 1085,
-      "artists_added": 2589,
-      "works_added": 14836
-    },
-    "2384952": {
-      "release_groups_added": 1165,
-      "releases_added": 2970,
-      "artists_added": 759,
-      "works_added": 2099
+      "release_groups_added": 591,
+      "releases_added": 1092,
+      "artists_added": 2592,
+      "works_added": 14879
     },
     "335606": {
       "release_groups_added": 3476,
-      "releases_added": 7581,
+      "releases_added": 7582,
       "artists_added": 1151,
       "works_added": 958
     },
@@ -1058,10 +1064,10 @@
       "works_added": 4004
     },
     "2221405": {
-      "release_groups_added": 1068,
-      "releases_added": 1775,
-      "artists_added": 1069,
-      "works_added": 1310
+      "release_groups_added": 1070,
+      "releases_added": 1778,
+      "artists_added": 1074,
+      "works_added": 1311
     },
     "1509086": {
       "release_groups_added": 453,
@@ -1075,17 +1081,11 @@
       "artists_added": 1064,
       "works_added": 3085
     },
-    "2449849": {
-      "release_groups_added": 1574,
-      "releases_added": 5936,
-      "artists_added": 552,
-      "works_added": 2325
-    },
     "626919": {
-      "release_groups_added": 5331,
-      "releases_added": 5525,
-      "artists_added": 4253,
-      "works_added": 798
+      "release_groups_added": 5381,
+      "releases_added": 5578,
+      "artists_added": 4285,
+      "works_added": 803
     },
     "1278230": {
       "release_groups_added": 781,
@@ -1131,15 +1131,15 @@
     },
     "2553919": {
       "release_groups_added": 548,
-      "releases_added": 1086,
+      "releases_added": 1088,
       "artists_added": 471,
       "works_added": 1497
     },
     "421304": {
       "release_groups_added": 413,
       "releases_added": 604,
-      "artists_added": 839,
-      "works_added": 4740
+      "artists_added": 840,
+      "works_added": 4741
     },
     "563876": {
       "release_groups_added": 217,
@@ -1192,8 +1192,8 @@
     "229784": {
       "release_groups_added": 1468,
       "releases_added": 2191,
-      "artists_added": 5986,
-      "works_added": 4298
+      "artists_added": 5987,
+      "works_added": 4299
     },
     "2371430": {
       "release_groups_added": 0,
@@ -1212,6 +1212,12 @@
       "releases_added": 5833,
       "artists_added": 1822,
       "works_added": 1406
+    },
+    "2621238": {
+      "release_groups_added": 2075,
+      "releases_added": 2857,
+      "artists_added": 1158,
+      "works_added": 639
     },
     "1486173": {
       "release_groups_added": 516,
@@ -1239,7 +1245,7 @@
     },
     "2295723": {
       "release_groups_added": 3350,
-      "releases_added": 4964,
+      "releases_added": 4966,
       "artists_added": 2455,
       "works_added": 4178
     },
@@ -1249,9 +1255,15 @@
       "artists_added": 863,
       "works_added": 4087
     },
+    "2368737": {
+      "release_groups_added": 2312,
+      "releases_added": 3839,
+      "artists_added": 995,
+      "works_added": 1425
+    },
     "2160932": {
-      "release_groups_added": 9907,
-      "releases_added": 11656,
+      "release_groups_added": 9912,
+      "releases_added": 11661,
       "artists_added": 4743,
       "works_added": 17
     },
@@ -1263,7 +1275,7 @@
     },
     "81537": {
       "release_groups_added": 1196,
-      "releases_added": 2655,
+      "releases_added": 2657,
       "artists_added": 2908,
       "works_added": 45
     },
@@ -1273,23 +1285,17 @@
       "artists_added": 3072,
       "works_added": 0
     },
-    "2621238": {
-      "release_groups_added": 2071,
-      "releases_added": 2857,
-      "artists_added": 1158,
-      "works_added": 639
+    "2122999": {
+      "release_groups_added": 2082,
+      "releases_added": 2251,
+      "artists_added": 1977,
+      "works_added": 1135
     },
     "2111142": {
-      "release_groups_added": 4435,
-      "releases_added": 5251,
-      "artists_added": 4553,
+      "release_groups_added": 4442,
+      "releases_added": 5258,
+      "artists_added": 4579,
       "works_added": 0
-    },
-    "2368737": {
-      "release_groups_added": 2251,
-      "releases_added": 3760,
-      "artists_added": 951,
-      "works_added": 1394
     },
     "2380517": {
       "release_groups_added": 595,
@@ -1298,10 +1304,10 @@
       "works_added": 1598
     },
     "2535067": {
-      "release_groups_added": 793,
-      "releases_added": 2333,
-      "artists_added": 1244,
-      "works_added": 1713
+      "release_groups_added": 795,
+      "releases_added": 2338,
+      "artists_added": 1247,
+      "works_added": 1714
     },
     "670166": {
       "release_groups_added": 2964,
@@ -1309,17 +1315,23 @@
       "artists_added": 2429,
       "works_added": 26
     },
-    "2377286": {
-      "release_groups_added": 3528,
-      "releases_added": 4204,
-      "artists_added": 2270,
-      "works_added": 1092
-    },
     "2259630": {
-      "release_groups_added": 524,
-      "releases_added": 1723,
-      "artists_added": 561,
-      "works_added": 1364
+      "release_groups_added": 526,
+      "releases_added": 1728,
+      "artists_added": 573,
+      "works_added": 1375
+    },
+    "2377286": {
+      "release_groups_added": 3532,
+      "releases_added": 4208,
+      "artists_added": 2274,
+      "works_added": 1094
+    },
+    "410770": {
+      "release_groups_added": 583,
+      "releases_added": 824,
+      "artists_added": 3524,
+      "works_added": 6274
     },
     "324215": {
       "release_groups_added": 1219,
@@ -1327,35 +1339,29 @@
       "artists_added": 3186,
       "works_added": 10752
     },
-    "410770": {
-      "release_groups_added": 580,
-      "releases_added": 820,
-      "artists_added": 3520,
-      "works_added": 6247
-    },
     "164047": {
-      "release_groups_added": 1278,
-      "releases_added": 3094,
+      "release_groups_added": 1280,
+      "releases_added": 3097,
       "artists_added": 1364,
-      "works_added": 17187
+      "works_added": 17214
     },
     "219335": {
       "release_groups_added": 3375,
-      "releases_added": 6079,
+      "releases_added": 6081,
       "artists_added": 2100,
       "works_added": 941
+    },
+    "1286958": {
+      "release_groups_added": 2867,
+      "releases_added": 4266,
+      "artists_added": 2388,
+      "works_added": 1033
     },
     "1281681": {
       "release_groups_added": 424,
       "releases_added": 2012,
       "artists_added": 110,
       "works_added": 17772
-    },
-    "1286958": {
-      "release_groups_added": 2865,
-      "releases_added": 4263,
-      "artists_added": 2361,
-      "works_added": 1033
     },
     "2511845": {
       "release_groups_added": 1864,
@@ -1400,10 +1406,10 @@
       "works_added": 11172
     },
     "2081980": {
-      "release_groups_added": 537,
-      "releases_added": 684,
-      "artists_added": 1151,
-      "works_added": 4087
+      "release_groups_added": 543,
+      "releases_added": 693,
+      "artists_added": 1164,
+      "works_added": 4104
     },
     "2091047": {
       "release_groups_added": 1249,
@@ -1444,7 +1450,7 @@
     "2280702": {
       "release_groups_added": 6690,
       "releases_added": 8970,
-      "artists_added": 2821,
+      "artists_added": 2823,
       "works_added": 383
     },
     "24942": {
@@ -1453,29 +1459,23 @@
       "artists_added": 4268,
       "works_added": 5539
     },
-    "2122999": {
-      "release_groups_added": 1888,
-      "releases_added": 2047,
-      "artists_added": 1913,
-      "works_added": 1135
-    },
     "388561": {
-      "release_groups_added": 9528,
-      "releases_added": 9755,
-      "artists_added": 2789,
-      "works_added": 257
-    },
-    "2621337": {
-      "release_groups_added": 2863,
-      "releases_added": 3938,
-      "artists_added": 1351,
-      "works_added": 1935
+      "release_groups_added": 9556,
+      "releases_added": 9783,
+      "artists_added": 2796,
+      "works_added": 261
     },
     "1289742": {
       "release_groups_added": 185,
-      "releases_added": 368,
-      "artists_added": 849,
-      "works_added": 7119
+      "releases_added": 371,
+      "artists_added": 854,
+      "works_added": 7185
+    },
+    "2621337": {
+      "release_groups_added": 2864,
+      "releases_added": 3940,
+      "artists_added": 1351,
+      "works_added": 1935
     },
     "2496932": {
       "release_groups_added": 13,
@@ -1510,14 +1510,14 @@
     "481744": {
       "release_groups_added": 205,
       "releases_added": 1174,
-      "artists_added": 2302,
-      "works_added": 2119
+      "artists_added": 2303,
+      "works_added": 2120
     },
     "298717": {
-      "release_groups_added": 311,
-      "releases_added": 725,
-      "artists_added": 1623,
-      "works_added": 3713
+      "release_groups_added": 327,
+      "releases_added": 742,
+      "artists_added": 1625,
+      "works_added": 3731
     },
     "2135992": {
       "release_groups_added": 171,
@@ -1528,8 +1528,8 @@
     "2351724": {
       "release_groups_added": 1899,
       "releases_added": 2519,
-      "artists_added": 1844,
-      "works_added": 1444
+      "artists_added": 1845,
+      "works_added": 1449
     },
     "68850": {
       "release_groups_added": 1641,
@@ -1542,6 +1542,24 @@
       "releases_added": 895,
       "artists_added": 564,
       "works_added": 0
+    },
+    "453993": {
+      "release_groups_added": 1278,
+      "releases_added": 1691,
+      "artists_added": 972,
+      "works_added": 3119
+    },
+    "2595955": {
+      "release_groups_added": 672,
+      "releases_added": 1073,
+      "artists_added": 1829,
+      "works_added": 4345
+    },
+    "2760203": {
+      "release_groups_added": 447,
+      "releases_added": 1249,
+      "artists_added": 864,
+      "works_added": 3516
     },
     "1332773": {
       "release_groups_added": 195,
@@ -1573,17 +1591,17 @@
       "artists_added": 89,
       "works_added": 173
     },
-    "2595955": {
-      "release_groups_added": 664,
-      "releases_added": 1059,
-      "artists_added": 1787,
-      "works_added": 4296
-    },
     "2112109": {
       "release_groups_added": 232,
       "releases_added": 514,
       "artists_added": 101,
       "works_added": 483
+    },
+    "1948459": {
+      "release_groups_added": 3263,
+      "releases_added": 4032,
+      "artists_added": 1675,
+      "works_added": 2522
     },
     "848980": {
       "release_groups_added": 26,
@@ -1593,7 +1611,7 @@
     },
     "657841": {
       "release_groups_added": 2179,
-      "releases_added": 3389,
+      "releases_added": 3390,
       "artists_added": 2962,
       "works_added": 0
     },
@@ -1609,23 +1627,17 @@
       "artists_added": 377,
       "works_added": 0
     },
+    "2140105": {
+      "release_groups_added": 5840,
+      "releases_added": 8261,
+      "artists_added": 268,
+      "works_added": 3
+    },
     "505621": {
       "release_groups_added": 440,
       "releases_added": 3747,
       "artists_added": 848,
       "works_added": 4093
-    },
-    "2760203": {
-      "release_groups_added": 444,
-      "releases_added": 1206,
-      "artists_added": 830,
-      "works_added": 3384
-    },
-    "453993": {
-      "release_groups_added": 1257,
-      "releases_added": 1663,
-      "artists_added": 926,
-      "works_added": 3017
     },
     "333050": {
       "release_groups_added": 123,
@@ -1639,29 +1651,29 @@
       "artists_added": 338,
       "works_added": 657
     },
+    "2135509": {
+      "release_groups_added": 423,
+      "releases_added": 909,
+      "artists_added": 880,
+      "works_added": 6075
+    },
     "2182152": {
       "release_groups_added": 62,
       "releases_added": 302,
       "artists_added": 339,
       "works_added": 2362
     },
-    "2140105": {
-      "release_groups_added": 5770,
-      "releases_added": 8118,
-      "artists_added": 267,
-      "works_added": 3
-    },
-    "1948459": {
-      "release_groups_added": 3187,
-      "releases_added": 3939,
-      "artists_added": 1648,
-      "works_added": 2250
-    },
     "2051067": {
-      "release_groups_added": 1992,
-      "releases_added": 3303,
-      "artists_added": 1731,
-      "works_added": 1543
+      "release_groups_added": 1996,
+      "releases_added": 3316,
+      "artists_added": 1738,
+      "works_added": 1544
+    },
+    "2039816": {
+      "release_groups_added": 496,
+      "releases_added": 522,
+      "artists_added": 254,
+      "works_added": 1291
     },
     "1807008": {
       "release_groups_added": 122,
@@ -1681,23 +1693,11 @@
       "artists_added": 410,
       "works_added": 589
     },
-    "2039816": {
-      "release_groups_added": 492,
-      "releases_added": 518,
-      "artists_added": 254,
-      "works_added": 1291
-    },
     "2065135": {
       "release_groups_added": 476,
       "releases_added": 620,
       "artists_added": 288,
       "works_added": 280
-    },
-    "2135509": {
-      "release_groups_added": 422,
-      "releases_added": 906,
-      "artists_added": 862,
-      "works_added": 5881
     },
     "1164294": {
       "release_groups_added": 1067,
@@ -1741,11 +1741,17 @@
       "artists_added": 210,
       "works_added": 1299
     },
+    "2684348": {
+      "release_groups_added": 594,
+      "releases_added": 1546,
+      "artists_added": 319,
+      "works_added": 1043
+    },
     "1886069": {
       "release_groups_added": 338,
       "releases_added": 352,
       "artists_added": 1192,
-      "works_added": 3394
+      "works_added": 3396
     },
     "2258363": {
       "release_groups_added": 2498,
@@ -1753,23 +1759,17 @@
       "artists_added": 1430,
       "works_added": 2633
     },
+    "121591": {
+      "release_groups_added": 3693,
+      "releases_added": 4199,
+      "artists_added": 1721,
+      "works_added": 98
+    },
     "368713": {
       "release_groups_added": 18,
       "releases_added": 205,
       "artists_added": 2668,
       "works_added": 236
-    },
-    "121591": {
-      "release_groups_added": 3691,
-      "releases_added": 4197,
-      "artists_added": 1721,
-      "works_added": 98
-    },
-    "2684348": {
-      "release_groups_added": 586,
-      "releases_added": 1532,
-      "artists_added": 315,
-      "works_added": 1030
     },
     "2288146": {
       "release_groups_added": 6162,
@@ -1777,23 +1777,23 @@
       "artists_added": 1270,
       "works_added": 0
     },
+    "2650751": {
+      "release_groups_added": 277,
+      "releases_added": 767,
+      "artists_added": 738,
+      "works_added": 3606
+    },
     "2231394": {
-      "release_groups_added": 5768,
-      "releases_added": 6596,
+      "release_groups_added": 5778,
+      "releases_added": 6610,
       "artists_added": 1348,
-      "works_added": 1595
+      "works_added": 1601
     },
     "2391966": {
       "release_groups_added": 304,
       "releases_added": 353,
       "artists_added": 1687,
       "works_added": 3588
-    },
-    "2650751": {
-      "release_groups_added": 259,
-      "releases_added": 735,
-      "artists_added": 727,
-      "works_added": 3559
     },
     "53217": {
       "release_groups_added": 344,
@@ -1814,14 +1814,20 @@
       "works_added": 433
     },
     "551316": {
-      "release_groups_added": 986,
-      "releases_added": 2195,
+      "release_groups_added": 989,
+      "releases_added": 2206,
       "artists_added": 1295,
       "works_added": 2917
     },
+    "2522228": {
+      "release_groups_added": 479,
+      "releases_added": 917,
+      "artists_added": 775,
+      "works_added": 2047
+    },
     "1295133": {
-      "release_groups_added": 6595,
-      "releases_added": 7981,
+      "release_groups_added": 6596,
+      "releases_added": 7982,
       "artists_added": 6171,
       "works_added": 638
     },
@@ -1831,11 +1837,11 @@
       "artists_added": 557,
       "works_added": 2481
     },
-    "2522228": {
-      "release_groups_added": 474,
-      "releases_added": 909,
-      "artists_added": 758,
-      "works_added": 2046
+    "47662": {
+      "release_groups_added": 701,
+      "releases_added": 1554,
+      "artists_added": 498,
+      "works_added": 969
     },
     "1026557": {
       "release_groups_added": 2753,
@@ -1848,12 +1854,6 @@
       "releases_added": 704,
       "artists_added": 6392,
       "works_added": 60
-    },
-    "47662": {
-      "release_groups_added": 698,
-      "releases_added": 1545,
-      "artists_added": 495,
-      "works_added": 965
     },
     "2433844": {
       "release_groups_added": 1132,
@@ -1869,19 +1869,19 @@
     },
     "2111819": {
       "release_groups_added": 1779,
-      "releases_added": 2255,
+      "releases_added": 2256,
       "artists_added": 1234,
       "works_added": 3086
     },
     "2274769": {
       "release_groups_added": 459,
-      "releases_added": 1077,
+      "releases_added": 1079,
       "artists_added": 717,
       "works_added": 1102
     },
     "2031254": {
-      "release_groups_added": 12950,
-      "releases_added": 13248,
+      "release_groups_added": 12955,
+      "releases_added": 13254,
       "artists_added": 2460,
       "works_added": 0
     },
@@ -1891,11 +1891,23 @@
       "artists_added": 2143,
       "works_added": 1002
     },
+    "211750": {
+      "release_groups_added": 597,
+      "releases_added": 1094,
+      "artists_added": 532,
+      "works_added": 992
+    },
     "134975": {
       "release_groups_added": 220,
       "releases_added": 1421,
       "artists_added": 890,
       "works_added": 1450
+    },
+    "2515957": {
+      "release_groups_added": 73,
+      "releases_added": 84,
+      "artists_added": 269,
+      "works_added": 1848
     },
     "927482": {
       "release_groups_added": 7622,
@@ -1903,11 +1915,11 @@
       "artists_added": 9682,
       "works_added": 0
     },
-    "211750": {
-      "release_groups_added": 592,
-      "releases_added": 1086,
-      "artists_added": 529,
-      "works_added": 987
+    "2198659": {
+      "release_groups_added": 4749,
+      "releases_added": 5761,
+      "artists_added": 1122,
+      "works_added": 72
     },
     "478668": {
       "release_groups_added": 785,
@@ -1921,22 +1933,22 @@
       "artists_added": 2596,
       "works_added": 641
     },
-    "2198659": {
-      "release_groups_added": 4739,
-      "releases_added": 5742,
-      "artists_added": 1121,
-      "works_added": 72
-    },
     "2221961": {
       "release_groups_added": 151,
       "releases_added": 493,
       "artists_added": 1197,
       "works_added": 2472
     },
+    "474599": {
+      "release_groups_added": 3732,
+      "releases_added": 5718,
+      "artists_added": 546,
+      "works_added": 9
+    },
     "425878": {
-      "release_groups_added": 528,
-      "releases_added": 3438,
-      "artists_added": 177,
+      "release_groups_added": 532,
+      "releases_added": 3444,
+      "artists_added": 178,
       "works_added": 0
     },
     "2380401": {
@@ -1945,17 +1957,17 @@
       "artists_added": 1516,
       "works_added": 3566
     },
-    "474599": {
-      "release_groups_added": 3716,
-      "releases_added": 5698,
-      "artists_added": 546,
-      "works_added": 9
-    },
     "2207913": {
       "release_groups_added": 5077,
       "releases_added": 6566,
       "artists_added": 1456,
       "works_added": 0
+    },
+    "550498": {
+      "release_groups_added": 357,
+      "releases_added": 494,
+      "artists_added": 369,
+      "works_added": 1764
     },
     "2295846": {
       "release_groups_added": 1377,
@@ -1975,17 +1987,17 @@
       "artists_added": 1308,
       "works_added": 3
     },
-    "550498": {
-      "release_groups_added": 356,
-      "releases_added": 493,
-      "artists_added": 369,
-      "works_added": 1762
-    },
     "506697": {
       "release_groups_added": 0,
       "releases_added": 0,
       "artists_added": 0,
       "works_added": 0
+    },
+    "453127": {
+      "release_groups_added": 489,
+      "releases_added": 776,
+      "artists_added": 1370,
+      "works_added": 2423
     },
     "90541": {
       "release_groups_added": 56,
@@ -1999,11 +2011,11 @@
       "artists_added": 435,
       "works_added": 3407
     },
-    "453127": {
-      "release_groups_added": 486,
-      "releases_added": 770,
-      "artists_added": 1365,
-      "works_added": 2423
+    "2608284": {
+      "release_groups_added": 1319,
+      "releases_added": 2020,
+      "artists_added": 138,
+      "works_added": 0
     },
     "283119": {
       "release_groups_added": 947,
@@ -2017,17 +2029,17 @@
       "artists_added": 745,
       "works_added": 2770
     },
-    "2608284": {
-      "release_groups_added": 1318,
-      "releases_added": 2019,
-      "artists_added": 138,
-      "works_added": 0
-    },
     "2121591": {
       "release_groups_added": 1835,
       "releases_added": 1924,
-      "artists_added": 10691,
+      "artists_added": 10712,
       "works_added": 89
+    },
+    "2440808": {
+      "release_groups_added": 1509,
+      "releases_added": 1593,
+      "artists_added": 1087,
+      "works_added": 2925
     },
     "221793": {
       "release_groups_added": 80,
@@ -2053,12 +2065,6 @@
       "artists_added": 7111,
       "works_added": 0
     },
-    "2440808": {
-      "release_groups_added": 1501,
-      "releases_added": 1584,
-      "artists_added": 1078,
-      "works_added": 2918
-    },
     "2116212": {
       "release_groups_added": 79,
       "releases_added": 78,
@@ -2066,9 +2072,9 @@
       "works_added": 277
     },
     "2029433": {
-      "release_groups_added": 6393,
-      "releases_added": 6606,
-      "artists_added": 10741,
+      "release_groups_added": 6408,
+      "releases_added": 6621,
+      "artists_added": 10792,
       "works_added": 83
     },
     "2143209": {
@@ -2078,16 +2084,28 @@
       "works_added": 512
     },
     "2598316": {
-      "release_groups_added": 3229,
-      "releases_added": 3298,
-      "artists_added": 735,
-      "works_added": 1242
+      "release_groups_added": 3242,
+      "releases_added": 3311,
+      "artists_added": 741,
+      "works_added": 1245
+    },
+    "2190199": {
+      "release_groups_added": 1196,
+      "releases_added": 1201,
+      "artists_added": 552,
+      "works_added": 0
     },
     "133198": {
       "release_groups_added": 276,
       "releases_added": 1514,
       "artists_added": 659,
       "works_added": 189
+    },
+    "1273020": {
+      "release_groups_added": 78,
+      "releases_added": 229,
+      "artists_added": 134,
+      "works_added": 104
     },
     "342956": {
       "release_groups_added": 4793,
@@ -2117,11 +2135,11 @@
       "release_groups_added": 1069,
       "releases_added": 1658,
       "artists_added": 142,
-      "works_added": 640
+      "works_added": 641
     },
     "2476111": {
-      "release_groups_added": 385,
-      "releases_added": 876,
+      "release_groups_added": 386,
+      "releases_added": 881,
       "artists_added": 1002,
       "works_added": 2010
     },
@@ -2131,17 +2149,17 @@
       "artists_added": 0,
       "works_added": 0
     },
-    "2515957": {
-      "release_groups_added": 65,
-      "releases_added": 76,
-      "artists_added": 249,
-      "works_added": 1596
+    "2495509": {
+      "release_groups_added": 1271,
+      "releases_added": 1646,
+      "artists_added": 694,
+      "works_added": 228
     },
-    "1273020": {
-      "release_groups_added": 78,
-      "releases_added": 229,
-      "artists_added": 131,
-      "works_added": 104
+    "64411": {
+      "release_groups_added": 996,
+      "releases_added": 1967,
+      "artists_added": 1120,
+      "works_added": 478
     },
     "2122608": {
       "release_groups_added": 1071,
@@ -2154,12 +2172,6 @@
       "releases_added": 453,
       "artists_added": 3,
       "works_added": 44
-    },
-    "64411": {
-      "release_groups_added": 994,
-      "releases_added": 1962,
-      "artists_added": 1078,
-      "works_added": 478
     },
     "418819": {
       "release_groups_added": 398,
@@ -2180,16 +2192,10 @@
       "works_added": 167
     },
     "566387": {
-      "release_groups_added": 2863,
-      "releases_added": 5705,
+      "release_groups_added": 2864,
+      "releases_added": 5706,
       "artists_added": 68,
       "works_added": 0
-    },
-    "2495509": {
-      "release_groups_added": 1270,
-      "releases_added": 1643,
-      "artists_added": 653,
-      "works_added": 227
     },
     "2124592": {
       "release_groups_added": 3513,
@@ -2197,23 +2203,35 @@
       "artists_added": 616,
       "works_added": 244
     },
+    "2439112": {
+      "release_groups_added": 5710,
+      "releases_added": 5998,
+      "artists_added": 1774,
+      "works_added": 0
+    },
+    "193022": {
+      "release_groups_added": 976,
+      "releases_added": 2373,
+      "artists_added": 1322,
+      "works_added": 485
+    },
     "2069085": {
       "release_groups_added": 6093,
       "releases_added": 6405,
       "artists_added": 1782,
       "works_added": 0
     },
-    "2439112": {
-      "release_groups_added": 5679,
-      "releases_added": 5966,
-      "artists_added": 1763,
-      "works_added": 0
+    "2786444": {
+      "release_groups_added": 971,
+      "releases_added": 975,
+      "artists_added": 129,
+      "works_added": 59
     },
-    "193022": {
-      "release_groups_added": 970,
-      "releases_added": 2363,
-      "artists_added": 1318,
-      "works_added": 476
+    "2209741": {
+      "release_groups_added": 1348,
+      "releases_added": 1508,
+      "artists_added": 622,
+      "works_added": 1606
     },
     "637561": {
       "release_groups_added": 941,
@@ -2227,6 +2245,18 @@
       "artists_added": 2880,
       "works_added": 2239
     },
+    "2181167": {
+      "release_groups_added": 128,
+      "releases_added": 774,
+      "artists_added": 87,
+      "works_added": 545
+    },
+    "2210025": {
+      "release_groups_added": 348,
+      "releases_added": 578,
+      "artists_added": 876,
+      "works_added": 0
+    },
     "20915": {
       "release_groups_added": 73,
       "releases_added": 506,
@@ -2239,17 +2269,11 @@
       "artists_added": 0,
       "works_added": 0
     },
-    "2181167": {
-      "release_groups_added": 128,
-      "releases_added": 774,
-      "artists_added": 87,
-      "works_added": 545
-    },
-    "2209741": {
-      "release_groups_added": 1340,
-      "releases_added": 1496,
-      "artists_added": 622,
-      "works_added": 1588
+    "1358990": {
+      "release_groups_added": 506,
+      "releases_added": 957,
+      "artists_added": 848,
+      "works_added": 1166
     },
     "526863": {
       "release_groups_added": 822,
@@ -2269,15 +2293,9 @@
       "artists_added": 573,
       "works_added": 48
     },
-    "1358990": {
-      "release_groups_added": 505,
-      "releases_added": 955,
-      "artists_added": 848,
-      "works_added": 1166
-    },
     "11100": {
-      "release_groups_added": 73,
-      "releases_added": 2135,
+      "release_groups_added": 74,
+      "releases_added": 2136,
       "artists_added": 873,
       "works_added": 22
     },
@@ -2290,20 +2308,20 @@
     "2134575": {
       "release_groups_added": 873,
       "releases_added": 1992,
-      "artists_added": 1711,
+      "artists_added": 1713,
       "works_added": 1387
+    },
+    "2779963": {
+      "release_groups_added": 776,
+      "releases_added": 961,
+      "artists_added": 206,
+      "works_added": 470
     },
     "155226": {
       "release_groups_added": 88,
       "releases_added": 201,
       "artists_added": 249,
       "works_added": 1423
-    },
-    "2779963": {
-      "release_groups_added": 776,
-      "releases_added": 960,
-      "artists_added": 201,
-      "works_added": 468
     },
     "133310": {
       "release_groups_added": 464,
@@ -2323,6 +2341,12 @@
       "artists_added": 593,
       "works_added": 0
     },
+    "1690940": {
+      "release_groups_added": 2977,
+      "releases_added": 3119,
+      "artists_added": 862,
+      "works_added": 0
+    },
     "2180134": {
       "release_groups_added": 696,
       "releases_added": 807,
@@ -2331,27 +2355,15 @@
     },
     "519178": {
       "release_groups_added": 2222,
-      "releases_added": 4266,
+      "releases_added": 4268,
       "artists_added": 1792,
       "works_added": 1106
-    },
-    "1690940": {
-      "release_groups_added": 2953,
-      "releases_added": 3094,
-      "artists_added": 857,
-      "works_added": 0
     },
     "422110": {
       "release_groups_added": 980,
       "releases_added": 2137,
       "artists_added": 659,
       "works_added": 1897
-    },
-    "2786444": {
-      "release_groups_added": 899,
-      "releases_added": 903,
-      "artists_added": 118,
-      "works_added": 58
     },
     "449206": {
       "release_groups_added": 293,
@@ -2364,6 +2376,12 @@
       "releases_added": 3576,
       "artists_added": 1484,
       "works_added": 432
+    },
+    "2576237": {
+      "release_groups_added": 1306,
+      "releases_added": 1523,
+      "artists_added": 426,
+      "works_added": 0
     },
     "500215": {
       "release_groups_added": 953,
@@ -2383,6 +2401,18 @@
       "artists_added": 651,
       "works_added": 1440
     },
+    "1777178": {
+      "release_groups_added": 3696,
+      "releases_added": 4076,
+      "artists_added": 1771,
+      "works_added": 83
+    },
+    "2442694": {
+      "release_groups_added": 572,
+      "releases_added": 825,
+      "artists_added": 126,
+      "works_added": 1351
+    },
     "311387": {
       "release_groups_added": 480,
       "releases_added": 1426,
@@ -2395,35 +2425,17 @@
       "artists_added": 701,
       "works_added": 2051
     },
-    "1777178": {
-      "release_groups_added": 3690,
-      "releases_added": 4070,
-      "artists_added": 1733,
-      "works_added": 83
-    },
-    "2576237": {
-      "release_groups_added": 1292,
-      "releases_added": 1508,
-      "artists_added": 421,
-      "works_added": 0
-    },
     "1312823": {
       "release_groups_added": 3410,
-      "releases_added": 4113,
+      "releases_added": 4115,
       "artists_added": 1659,
       "works_added": 4445
     },
     "2434209": {
-      "release_groups_added": 1086,
-      "releases_added": 3112,
+      "release_groups_added": 1090,
+      "releases_added": 3118,
       "artists_added": 140,
       "works_added": 216
-    },
-    "2210025": {
-      "release_groups_added": 345,
-      "releases_added": 567,
-      "artists_added": 843,
-      "works_added": 0
     },
     "678525": {
       "release_groups_added": 225,
@@ -2431,11 +2443,11 @@
       "artists_added": 1306,
       "works_added": 2133
     },
-    "2442694": {
-      "release_groups_added": 557,
-      "releases_added": 808,
-      "artists_added": 114,
-      "works_added": 1350
+    "2724252": {
+      "release_groups_added": 680,
+      "releases_added": 889,
+      "artists_added": 268,
+      "works_added": 1392
     },
     "131974": {
       "release_groups_added": 305,
@@ -2450,28 +2462,34 @@
       "works_added": 402
     },
     "2380269": {
-      "release_groups_added": 2041,
-      "releases_added": 3527,
+      "release_groups_added": 2043,
+      "releases_added": 3530,
       "artists_added": 407,
-      "works_added": 1728
+      "works_added": 1730
+    },
+    "2270506": {
+      "release_groups_added": 141,
+      "releases_added": 225,
+      "artists_added": 622,
+      "works_added": 1587
+    },
+    "2616678": {
+      "release_groups_added": 344,
+      "releases_added": 647,
+      "artists_added": 1038,
+      "works_added": 1681
+    },
+    "2368708": {
+      "release_groups_added": 2587,
+      "releases_added": 3055,
+      "artists_added": 1197,
+      "works_added": 1036
     },
     "702926": {
       "release_groups_added": 284,
       "releases_added": 662,
       "artists_added": 897,
       "works_added": 1010
-    },
-    "2270506": {
-      "release_groups_added": 140,
-      "releases_added": 223,
-      "artists_added": 620,
-      "works_added": 1587
-    },
-    "2368708": {
-      "release_groups_added": 2584,
-      "releases_added": 3051,
-      "artists_added": 1195,
-      "works_added": 1036
     },
     "1274938": {
       "release_groups_added": 640,
@@ -2485,23 +2503,17 @@
       "artists_added": 2166,
       "works_added": 0
     },
+    "2021714": {
+      "release_groups_added": 308,
+      "releases_added": 451,
+      "artists_added": 86,
+      "works_added": 556
+    },
     "798287": {
       "release_groups_added": 1520,
       "releases_added": 2630,
       "artists_added": 2920,
       "works_added": 3
-    },
-    "2021714": {
-      "release_groups_added": 307,
-      "releases_added": 450,
-      "artists_added": 86,
-      "works_added": 556
-    },
-    "2616678": {
-      "release_groups_added": 339,
-      "releases_added": 635,
-      "artists_added": 1035,
-      "works_added": 1648
     },
     "196502": {
       "release_groups_added": 1678,
@@ -2521,17 +2533,41 @@
       "artists_added": 240,
       "works_added": 1801
     },
-    "2724252": {
-      "release_groups_added": 674,
-      "releases_added": 869,
-      "artists_added": 267,
-      "works_added": 1385
-    },
     "2118563": {
-      "release_groups_added": 594,
-      "releases_added": 1270,
+      "release_groups_added": 595,
+      "releases_added": 1273,
       "artists_added": 101,
       "works_added": 450
+    },
+    "2486972": {
+      "release_groups_added": 102,
+      "releases_added": 652,
+      "artists_added": 291,
+      "works_added": 1397
+    },
+    "2609854": {
+      "release_groups_added": 1679,
+      "releases_added": 1692,
+      "artists_added": 364,
+      "works_added": 0
+    },
+    "188718": {
+      "release_groups_added": 304,
+      "releases_added": 1072,
+      "artists_added": 2376,
+      "works_added": 1285
+    },
+    "2023393": {
+      "release_groups_added": 40,
+      "releases_added": 264,
+      "artists_added": 614,
+      "works_added": 810
+    },
+    "2853867": {
+      "release_groups_added": 44,
+      "releases_added": 100,
+      "artists_added": 44,
+      "works_added": 1114
     },
     "2097007": {
       "release_groups_added": 5634,
@@ -2539,17 +2575,11 @@
       "artists_added": 3034,
       "works_added": 2
     },
-    "2023393": {
-      "release_groups_added": 39,
-      "releases_added": 263,
-      "artists_added": 608,
-      "works_added": 810
-    },
-    "2486972": {
-      "release_groups_added": 98,
-      "releases_added": 635,
-      "artists_added": 287,
-      "works_added": 1387
+    "525772": {
+      "release_groups_added": 1131,
+      "releases_added": 1176,
+      "artists_added": 2063,
+      "works_added": 211
     },
     "177911": {
       "release_groups_added": 869,
@@ -2581,12 +2611,6 @@
       "artists_added": 108,
       "works_added": 0
     },
-    "525772": {
-      "release_groups_added": 1129,
-      "releases_added": 1175,
-      "artists_added": 2053,
-      "works_added": 211
-    },
     "2212707": {
       "release_groups_added": 233,
       "releases_added": 300,
@@ -2607,19 +2631,25 @@
     },
     "2021071": {
       "release_groups_added": 288,
-      "releases_added": 724,
-      "artists_added": 434,
+      "releases_added": 725,
+      "artists_added": 435,
       "works_added": 4620
     },
+    "2155835": {
+      "release_groups_added": 592,
+      "releases_added": 687,
+      "artists_added": 1871,
+      "works_added": 779
+    },
     "2292802": {
-      "release_groups_added": 5662,
-      "releases_added": 6003,
-      "artists_added": 1144,
+      "release_groups_added": 5671,
+      "releases_added": 6012,
+      "artists_added": 1154,
       "works_added": 0
     },
     "702551": {
-      "release_groups_added": 2092,
-      "releases_added": 2709,
+      "release_groups_added": 2094,
+      "releases_added": 2711,
       "artists_added": 743,
       "works_added": 496
     },
@@ -2629,17 +2659,29 @@
       "artists_added": 231,
       "works_added": 0
     },
+    "2330342": {
+      "release_groups_added": 97,
+      "releases_added": 150,
+      "artists_added": 136,
+      "works_added": 821
+    },
+    "2330594": {
+      "release_groups_added": 250,
+      "releases_added": 301,
+      "artists_added": 316,
+      "works_added": 15265
+    },
     "1492949": {
       "release_groups_added": 141,
       "releases_added": 168,
       "artists_added": 392,
       "works_added": 1614
     },
-    "2330342": {
-      "release_groups_added": 97,
-      "releases_added": 150,
-      "artists_added": 136,
-      "works_added": 818
+    "232747": {
+      "release_groups_added": 6425,
+      "releases_added": 8963,
+      "artists_added": 371,
+      "works_added": 0
     },
     "397675": {
       "release_groups_added": 86,
@@ -2654,22 +2696,10 @@
       "works_added": 2330
     },
     "1399353": {
-      "release_groups_added": 340,
-      "releases_added": 1145,
+      "release_groups_added": 341,
+      "releases_added": 1146,
       "artists_added": 543,
       "works_added": 2271
-    },
-    "2853867": {
-      "release_groups_added": 44,
-      "releases_added": 98,
-      "artists_added": 38,
-      "works_added": 1000
-    },
-    "2609854": {
-      "release_groups_added": 1645,
-      "releases_added": 1652,
-      "artists_added": 336,
-      "works_added": 0
     },
     "1802546": {
       "release_groups_added": 8282,
@@ -2683,17 +2713,11 @@
       "artists_added": 1859,
       "works_added": 935
     },
-    "232747": {
-      "release_groups_added": 6406,
-      "releases_added": 8914,
-      "artists_added": 371,
+    "2424543": {
+      "release_groups_added": 1177,
+      "releases_added": 1394,
+      "artists_added": 102,
       "works_added": 0
-    },
-    "2155835": {
-      "release_groups_added": 580,
-      "releases_added": 675,
-      "artists_added": 1836,
-      "works_added": 769
     },
     "197490": {
       "release_groups_added": 0,
@@ -2707,17 +2731,11 @@
       "artists_added": 1613,
       "works_added": 1341
     },
-    "2424543": {
-      "release_groups_added": 1166,
-      "releases_added": 1383,
-      "artists_added": 101,
-      "works_added": 0
-    },
-    "188718": {
-      "release_groups_added": 298,
-      "releases_added": 1058,
-      "artists_added": 2337,
-      "works_added": 1203
+    "1284700": {
+      "release_groups_added": 3025,
+      "releases_added": 3557,
+      "artists_added": 1104,
+      "works_added": 8
     },
     "692202": {
       "release_groups_added": 1311,
@@ -2725,17 +2743,17 @@
       "artists_added": 145,
       "works_added": 32
     },
+    "1979281": {
+      "release_groups_added": 1072,
+      "releases_added": 1583,
+      "artists_added": 549,
+      "works_added": 120
+    },
     "1283651": {
       "release_groups_added": 5,
       "releases_added": 4,
       "artists_added": 20604,
       "works_added": 0
-    },
-    "1284700": {
-      "release_groups_added": 3015,
-      "releases_added": 3547,
-      "artists_added": 1102,
-      "works_added": 8
     },
     "518894": {
       "release_groups_added": 4411,
@@ -2755,17 +2773,29 @@
       "artists_added": 1428,
       "works_added": 6579
     },
+    "1961550": {
+      "release_groups_added": 1280,
+      "releases_added": 2887,
+      "artists_added": 536,
+      "works_added": 1588
+    },
     "2372907": {
       "release_groups_added": 558,
       "releases_added": 1272,
       "artists_added": 1367,
       "works_added": 2650
     },
-    "1961550": {
-      "release_groups_added": 1280,
-      "releases_added": 2886,
-      "artists_added": 536,
-      "works_added": 1586
+    "1790794": {
+      "release_groups_added": 939,
+      "releases_added": 1535,
+      "artists_added": 112,
+      "works_added": 143
+    },
+    "2088653": {
+      "release_groups_added": 5075,
+      "releases_added": 5081,
+      "artists_added": 1640,
+      "works_added": 0
     },
     "2040792": {
       "release_groups_added": 1515,
@@ -2785,23 +2815,11 @@
       "artists_added": 797,
       "works_added": 116
     },
-    "1790794": {
-      "release_groups_added": 938,
-      "releases_added": 1529,
-      "artists_added": 111,
-      "works_added": 143
-    },
     "2191230": {
       "release_groups_added": 3573,
       "releases_added": 3578,
       "artists_added": 1625,
       "works_added": 0
-    },
-    "1979281": {
-      "release_groups_added": 1062,
-      "releases_added": 1565,
-      "artists_added": 541,
-      "works_added": 120
     },
     "2078154": {
       "release_groups_added": 739,
@@ -2809,11 +2827,11 @@
       "artists_added": 839,
       "works_added": 379
     },
-    "2330594": {
-      "release_groups_added": 244,
-      "releases_added": 293,
-      "artists_added": 309,
-      "works_added": 14163
+    "565037": {
+      "release_groups_added": 146,
+      "releases_added": 396,
+      "artists_added": 167,
+      "works_added": 178
     },
     "514314": {
       "release_groups_added": 2389,
@@ -2821,23 +2839,23 @@
       "artists_added": 1678,
       "works_added": 859
     },
-    "2088653": {
-      "release_groups_added": 4970,
-      "releases_added": 4974,
-      "artists_added": 1620,
-      "works_added": 0
-    },
     "577622": {
       "release_groups_added": 81,
       "releases_added": 141,
       "artists_added": 699,
       "works_added": 890
     },
-    "2190199": {
-      "release_groups_added": 837,
-      "releases_added": 842,
-      "artists_added": 456,
-      "works_added": 0
+    "2220475": {
+      "release_groups_added": 156,
+      "releases_added": 802,
+      "artists_added": 541,
+      "works_added": 2713
+    },
+    "2146458": {
+      "release_groups_added": 834,
+      "releases_added": 1066,
+      "artists_added": 106,
+      "works_added": 358
     },
     "217402": {
       "release_groups_added": 830,
@@ -2845,23 +2863,11 @@
       "artists_added": 766,
       "works_added": 178
     },
-    "2220475": {
-      "release_groups_added": 156,
-      "releases_added": 796,
-      "artists_added": 538,
-      "works_added": 2653
-    },
     "751269": {
       "release_groups_added": 1374,
       "releases_added": 2436,
       "artists_added": 974,
       "works_added": 468
-    },
-    "2146458": {
-      "release_groups_added": 829,
-      "releases_added": 1054,
-      "artists_added": 106,
-      "works_added": 358
     },
     "328771": {
       "release_groups_added": 440,
@@ -2889,14 +2895,14 @@
     },
     "87165": {
       "release_groups_added": 2143,
-      "releases_added": 3243,
+      "releases_added": 3245,
       "artists_added": 1928,
       "works_added": 25
     },
     "211185": {
-      "release_groups_added": 2978,
-      "releases_added": 4616,
-      "artists_added": 2235,
+      "release_groups_added": 2979,
+      "releases_added": 4617,
+      "artists_added": 2236,
       "works_added": 3
     },
     "803590": {
@@ -2935,12 +2941,6 @@
       "artists_added": 1437,
       "works_added": 0
     },
-    "565037": {
-      "release_groups_added": 142,
-      "releases_added": 380,
-      "artists_added": 161,
-      "works_added": 178
-    },
     "178873": {
       "release_groups_added": 1520,
       "releases_added": 1673,
@@ -2952,6 +2952,12 @@
       "releases_added": 1236,
       "artists_added": 739,
       "works_added": 347
+    },
+    "11693": {
+      "release_groups_added": 197,
+      "releases_added": 1226,
+      "artists_added": 566,
+      "works_added": 497
     },
     "2267466": {
       "release_groups_added": 1138,
@@ -2984,20 +2990,14 @@
       "works_added": 1206
     },
     "1099141": {
-      "release_groups_added": 875,
-      "releases_added": 1666,
-      "artists_added": 1092,
+      "release_groups_added": 877,
+      "releases_added": 1668,
+      "artists_added": 1101,
       "works_added": 2113
     },
-    "2093072": {
-      "release_groups_added": 1342,
-      "releases_added": 2016,
-      "artists_added": 291,
-      "works_added": 1127
-    },
     "2121553": {
-      "release_groups_added": 347,
-      "releases_added": 801,
+      "release_groups_added": 348,
+      "releases_added": 802,
       "artists_added": 255,
       "works_added": 624
     }
